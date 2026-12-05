@@ -1,0 +1,34 @@
+#include <afxres.h>
+#include <commctrl.h>
+#include "resource.h"
+
+IDD_MONITOR DIALOGEX 0, 0, 526, 332
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_MINIMIZEBOX
+CAPTION "Motor & Sensor Monitor"
+FONT 9, "Segoe UI"
+BEGIN
+    GROUPBOX "Connection", -1, 8, 6, 510, 47
+    LTEXT "Host", -1, 18, 25, 23, 11
+    EDITTEXT IDC_HOST, 43, 22, 91, 15, ES_AUTOHSCROLL
+    LTEXT "Port", -1, 145, 25, 20, 11
+    EDITTEXT IDC_PORT, 169, 22, 42, 15, ES_NUMBER | ES_AUTOHSCROLL
+    PUSHBUTTON "Connect", IDC_CONNECT, 222, 21, 72, 17
+    LTEXT "Disconnected", IDC_STATUS, 305, 25, 194, 12
+    GROUPBOX "Motor Control", -1, 8, 58, 162, 155
+    LTEXT "Target (RPM)", -1, 18, 78, 63, 11
+    EDITTEXT IDC_TARGET, 88, 75, 66, 15, ES_NUMBER | ES_AUTOHSCROLL
+    PUSHBUTTON "Start", IDC_START, 18, 98, 64, 18
+    PUSHBUTTON "Stop", IDC_STOP, 89, 98, 65, 18
+    LTEXT "Live speed", -1, 18, 133, 63, 11
+    LTEXT "-", IDC_SPEED, 88, 133, 66, 11
+    LTEXT "State", -1, 18, 151, 63, 11
+    LTEXT "-", IDC_STATE, 88, 151, 66, 11
+    GROUPBOX "Sensor Readings", -1, 177, 58, 341, 155
+    LTEXT "Temperature", -1, 188, 77, 59, 11
+    LTEXT "-", IDC_TEMP, 251, 77, 73, 11
+    LTEXT "Vibration", -1, 337, 77, 49, 11
+    LTEXT "-", IDC_VIBRATION, 395, 77, 110, 11
+    CONTROL "", IDC_CHART, "Static", SS_OWNERDRAW | WS_CHILD | WS_VISIBLE, 188, 93, 319, 110
+    GROUPBOX "Event Log", -1, 8, 218, 510, 105
+    CONTROL "", IDC_LOG, "SysListView32", LVS_REPORT | LVS_SINGLESEL | WS_BORDER | WS_TABSTOP, 18, 232, 490, 81
+END
