@@ -31,6 +31,7 @@
   </PropertyGroup>
   <ItemDefinitionGroup>
     <ClCompile>
+      <PreprocessorDefinitions>NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <WarningLevel>Level4</WarningLevel>
       <LanguageStandard>stdcpp17</LanguageStandard>
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
@@ -42,7 +43,15 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Monitor.cpp" />
+    <ClCompile Include="MonitorApp.cpp" />
+    <ClCompile Include="MonitorDialog.cpp" />
+    <ClCompile Include="DeviceSocket.cpp" />
+    <ClCompile Include="SpeedChart.cpp" />
+    <ClInclude Include="MonitorApp.h" />
+    <ClInclude Include="MonitorDialog.h" />
+    <ClInclude Include="DeviceSocket.h" />
+    <ClInclude Include="SpeedChart.h" />
+    <ClInclude Include="LineBuffer.h" />
     <ClInclude Include="Protocol.h" />
     <ResourceCompile Include="Monitor.rc" />
     <ClInclude Include="resource.h" />

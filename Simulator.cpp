@@ -14,6 +14,7 @@ using Socket = int;
 constexpr Socket InvalidSocket = -1;
 void Close(Socket socket) { close(socket); }
 #endif
+#include "LineBuffer.h"
 #include "Protocol.h"
 #include <chrono>
 #include <cmath>

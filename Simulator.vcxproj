@@ -43,6 +43,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="Simulator.cpp" />
+    <ClInclude Include="LineBuffer.h" />
     <ClInclude Include="Protocol.h" />
 
   </ItemGroup>
