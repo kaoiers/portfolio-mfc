@@ -2,6 +2,12 @@
 
 C++·MFC 다이얼로그에서 TCP로 모터 시뮬레이터를 제어하고 회전 속도, 온도, 진동을 표시하는 Windows 응용 소프트웨어입니다. 시뮬레이터는 별도 콘솔 프로그램이며 물리 장비 없이 동작을 재현할 수 있습니다.
 
+## 실행 화면
+
+![장비 시뮬레이터에 연결해 모터를 1,200 RPM으로 운전하는 MFC 화면](docs/motor-monitor.webp)
+
+목표 속도에 도달한 뒤의 회전 속도 그래프, 온도·진동 수치, 연결 및 명령 로그입니다.
+
 ## Visual Studio 2026 설치
 
 1. 실행 중인 Visual Studio를 닫고, Windows 시작 메뉴에서 **Visual Studio Installer**를 엽니다.
